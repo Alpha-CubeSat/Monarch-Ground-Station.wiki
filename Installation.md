@@ -22,4 +22,4 @@ Note that prnGen.py is used to generate new prns. It's not related to modulation
 # 3.Install python dependencies
 Some python lib is required to run the decoder, please search and install them:
 
-numpy,matplotlib,scipy,dask,tqdm,joblib.
+numpy, matplotlib, scipy, dask, tqdm, joblib.
