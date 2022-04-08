@@ -2,6 +2,6 @@ Welcome to the Monarch-Ground-Station wiki!
 
 This repo has the file that you need to decode the signal from our chipSat.
 
-## Installation
+## [Installation](https://github.com/Alpha-CubeSat/Monarch-Ground-Station/wiki/Installation)
 
-## Recording
+## [Recording](https://github.com/Alpha-CubeSat/Monarch-Ground-Station/wiki/Recording)
