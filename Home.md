@@ -9,3 +9,23 @@ This repo has the file that you need to decode the signal from our chipSat.
 ## [Recording](https://github.com/Alpha-CubeSat/Monarch-Ground-Station/wiki/Recording)
 
 ## [Decoding](https://github.com/Alpha-CubeSat/Monarch-Ground-Station/wiki/Decoding)
+
+# Principle
+
+# Hardware
+
+# Design
+
+## [Recording GNU Flow Graph]
+
+## [PRN Generating]
+
+## [Decoding]
+
+### [Correlation]
+
+### [Data Extracting]
+
+### [Forward Error Correction]
+
+`
