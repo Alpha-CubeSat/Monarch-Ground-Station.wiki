@@ -12,7 +12,7 @@ This repo has the file that you need to decode the signal from our chipSat.
 
 # Principle
 
-# Hardware
+# [Hardware](https://github.com/Alpha-CubeSat/Monarch-Ground-Station/wiki/Hardware)
 
 # Design
 
