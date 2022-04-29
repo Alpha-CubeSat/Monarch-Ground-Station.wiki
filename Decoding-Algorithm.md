@@ -26,4 +26,4 @@ The deocder uses Scipy's peak finding algorithm to find all possible preamble po
 
 ## Forward Error Correction
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\sum_{j=i-1}^{i+1}(M_p(j)-M_0(j)) > \sum_{j=i-1}^{i+1}(M_1(j)-M_0(j))
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\sum_{j=i-1}^{i+1}(M_p(j)-M_0(j))>\sum_{j=i-1}^{i+1}(M_1(j)-M_0(j))
