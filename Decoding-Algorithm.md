@@ -22,5 +22,8 @@ As the image above shows, each prn is segemented. The way to detemine 1 or 0 is 
 
 The deocder uses Scipy's peak finding algorithm to find all possible preamble position. To find the begining of the first prn, the decoder compares the sliding average of (Magnitue(preamble) - Magnitue(prn0)) and abs(Magnitue(prn1) - Magnitue(prn0)). Once the later is greater than the former, the point is considered as the begining of the first prn.
 
+![f1]
 
 ## Forward Error Correction
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\sum(M_p(j)-M_0(j))
