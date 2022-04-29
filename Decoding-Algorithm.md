@@ -20,7 +20,7 @@ The correlation results should looks like this, the auxiliary vertical lines are
 ## Data extraction
 As the image above shows, each prn is segemented. The way to detemine 1 or 0 is simply adding up all magnitude in each segement and checking its sign. The segmentation is reletively easy once the begining of the first prn is found, since each prn has a fixed length.
 
-The deocder uses Scipy's peak finding algorithm to find all possible preamble position. To find the begining of the first prn, the decoder compares the sliding average of (Magnitue(preamble) - Magnitue(prn0)) and abs(Magnitue(prn1) - Magnitue(prn0)). Once the later is greater than the former, the point is considered as the begining of the first prn.
+The deocder uses Scipy's peak finding algorithm to find all possible preamble position. To find the begining of the first prn, the decoder compares the sliding average of (Magnitue(preamble) - Magnitue(prn0)) and abs(Magnitue(prn1) - Magnitue(prn0)). Once the later is greater than the former, the point is considered as the begining of the first prn. we choose 1 as the averaging radius.
 
 ![f1]
 
